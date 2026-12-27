@@ -1,0 +1,30 @@
+# Datasets
+datasets/
+
+# Kaggle files and training backups
+kaggle_upload/
+model-backup/
+runs/
+
+# Temporary files
+__pycache__/
+*.pyc
+*.zip
+*.rar
+annotation_conflict_*.png
+duplicate_sample_*.png
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Original unclean Kaggle notebook
+notebooks/construction3.ipynb

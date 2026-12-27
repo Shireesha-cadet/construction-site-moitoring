@@ -1,0 +1,25 @@
+# Replace path with the absolute path to your merged_stratified dataset.
+path: datasets/merged_stratified
+train: train/images
+val: valid/images
+test: test/images
+nc: 18
+names:
+  - Person
+  - Hardhat
+  - NO-Hardhat
+  - Gloves
+  - NO-Gloves
+  - Goggles
+  - NO-Goggles
+  - Mask
+  - NO-Mask
+  - Safety Vest
+  - NO-Safety Vest
+  - Excavator
+  - Wheel Loader
+  - Dump Truck
+  - Ladder
+  - Safety Cone
+  - Fall-Detected
+  - Vehicle
